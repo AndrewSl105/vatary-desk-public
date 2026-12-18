@@ -3,7 +3,10 @@
 # Vatary Desk
 
 **A document workspace with AI built in.**
-<img width="1269" height="952" alt="image" src="https://github.com/user-attachments/assets/cf2059a0-6108-4e67-ab61-dbb1b604b88b" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/architecture-dark.png">
+  <img alt="Vatary Desk architecture: a React PWA behind nginx, a NestJS API, a Go orchestrator calling docsvc and the AI Runtime, PostgreSQL with pgvector, Cloudflare R2, LLM providers, and Sentry, PostHog, Clarity, Loki and Grafana for observability" src="docs/architecture-light.png" width="100%">
+</picture>
 
 Open almost any file, edit PDFs in place, keep everything in folders with full version history, and share it with your team. All in one browser tab.
 
